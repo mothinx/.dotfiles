@@ -97,7 +97,8 @@ source $ZSH/oh-my-zsh.sh
 # For a full list of active aliases, run `alias`.
 #
 alias gtd="python3 ~/.dotfiles/scripts/trello.py"
-
+alias agecapDir="cd /mnt/d/code/agecap/agecap"
+alias decaDir="cd /mnt/d/code/deca/deca"
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
