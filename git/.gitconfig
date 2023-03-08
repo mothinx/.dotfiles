@@ -3,7 +3,7 @@
     email = 9392139+mothinx@users.noreply.github.com
     username = mothinx
 [core]
-    editor = vim
+    editor = nvim
 
 [commit]
 	template = ~/.gitmessage
