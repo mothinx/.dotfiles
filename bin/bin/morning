@@ -1,0 +1,12 @@
+
+#!/bin/bash
+## morning 
+## Open some stuff for my morning review 
+
+# Calendar 
+google-chrome-stable https://calendar.proton.me/
+
+sleep 3
+
+# Notion
+google-chrome-stable --new-tab https://www.notion.so/Home-NOTION_PAGE_ID
