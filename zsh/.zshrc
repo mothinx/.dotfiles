@@ -6,7 +6,6 @@ plugins=(git)
 
 source $ZSH/oh-my-zsh.sh
 
-export PATH=$PATH:"~/bin"
 
 if [ -f ~/.aliases ]; then
     source $HOME/.aliases
@@ -34,3 +33,5 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME:$PATH" ;;
 esac
 # pnpm end
+#
+export PATH="~/bin":$PATH
