@@ -1,4 +1,4 @@
-export ZSH="~/.oh-my-zsh"
+export ZSH="/home/user/.oh-my-zsh"
 
 ZSH_THEME="kolo"
 
