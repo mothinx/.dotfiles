@@ -44,3 +44,5 @@ export PATH="$PATH:/opt/nvim-linux64/bin"
 
 export PATH=$PATH:/home/user/go/bin
 
+export PATH="/home/user/.cargo/bin:$PATH"
+export PATH="$HOME/.local/share/bob/nvim-bin:$PATH"
