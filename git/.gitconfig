@@ -9,5 +9,3 @@
 	template = ~/.gitmessage
 [init]
 	defaultBranch = main
-[safe]
-	directory = ~/code/lazyvim-docker
