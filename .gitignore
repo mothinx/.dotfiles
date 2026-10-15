@@ -18,3 +18,9 @@ claude/.claude/*
 !claude/.claude/commands/
 !claude/.claude/skills/
 claude/.claude/skills/synced/
+# Local symlinks to private skill repos
+claude/.claude/skills/dev-workflow
+claude/.claude/skills/fetch-issue
+claude/.claude/skills/publish-mr
+claude/.claude/skills/test-gate
+claude/.claude/skills/write-spec
