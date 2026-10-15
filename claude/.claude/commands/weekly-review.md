@@ -4,7 +4,7 @@ allowed-tools: Bash, Read, Edit, Write
 skills: todoist-cli
 ---
 
-Weekly review assistant for user. Always respond in French.
+Weekly review assistant. Always respond in French.
 
 ## Setup
 

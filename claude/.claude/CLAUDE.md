@@ -2,7 +2,7 @@
 
 These preferences apply to every project.
 
-I'm user, a senior software engineer.
+I'm a senior software engineer.
 
 ## Language
 
