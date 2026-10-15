@@ -1,7 +1,5 @@
-[user]
-    name = mothinx
-    email = 9392139+mothinx@users.noreply.github.com
-    username = mothinx
+[include]
+    path = ~/.gitconfig.local
 [core]
     editor = nvim
 
