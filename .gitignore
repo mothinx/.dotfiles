@@ -24,3 +24,7 @@ claude/.claude/skills/fetch-issue
 claude/.claude/skills/publish-mr
 claude/.claude/skills/test-gate
 claude/.claude/skills/write-spec
+
+# Herdr runtime state
+herdr/.config/herdr/*
+!herdr/.config/herdr/config.toml
